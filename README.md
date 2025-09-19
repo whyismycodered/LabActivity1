@@ -1,3 +1,5 @@
+This markdown file has been edited
+
 # Laboratory Exercise 1: Introduction to Git and GitHub
 
 ---
